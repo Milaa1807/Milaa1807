@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Sharmilaa Sankaran 👋
 
-<!--
-**Milaa1807/Milaa1807** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final Year Computer Science Student at UPM  
+💻 Full-Stack Developer | AI, SaaS & IoT Builder  
+🚀 Passionate about building intelligent automation systems and scalable products
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Current Projects
+- **PulseIntel** – AI-powered social media intelligence platform
+- **TalkShop AI** – omnichannel business automation platform with WhatsApp AI auto-reply, voice caller agent, and Telegram customer support bots
+- **FYP Research Project** – emotion-aware human activity recognition with anomaly detection and real-time alert system using wearable sensors
+
+---
+
+## 🛠 Tech Stack
+**Frontend:** React, Next.js, Tailwind CSS  
+**Backend:** Node.js, Express, TypeScript  
+**Database:** PostgreSQL, Supabase  
+**AI & APIs:** OpenAI API, Meta Developers API, Telegram Bot API  
+**IoT & ML:** ESP32, wearable sensors, anomaly detection, activity recognition  
+
+---
+
+## 🎯 Currently Exploring
+- AI automation workflows
+- SaaS product development
+- real-time anomaly detection systems
+- startup product pitching
+
+---
+
+## 📫 Connect With Me
+GitHub: @Milaa1807
